@@ -1,0 +1,80 @@
+{
+  "persons": [
+    {
+      "name": "Arto Hellas",
+      "number": "040-123456",
+      "id": "1"
+    },
+    {
+      "name": "Ada Lovelace",
+      "number": "39-44-5323523",
+      "id": "2"
+    },
+    {
+      "name": "Dan Abramov",
+      "number": "12-43-234345",
+      "id": "3"
+    },
+    {
+      "name": "Mary Poppendieck",
+      "number": "39-23-6423122",
+      "id": "4"
+    },
+    {
+      "name": "John Doe",
+      "number": "555-1234",
+      "id": "5"
+    },
+    {
+      "name": "Jane Smith",
+      "number": "555-5678",
+      "id": "6"
+    },
+    {
+      "name": "Alice Johnson",
+      "number": "555-9012",
+      "id": "7"
+    },
+    {
+      "name": "Bob Brown",
+      "number": "555-3456",
+      "id": "8"
+    },
+    {
+      "name": "Charlie Davis",
+      "number": "555-7890",
+      "id": "9"
+    },
+    {
+      "name": "Eve Wilson",
+      "number": "555-2345",
+      "id": "10"
+    },
+    {
+      "name": "Frank Miller",
+      "number": "555-6789",
+      "id": "11"
+    },
+    {
+      "name": "Grace Lee",
+      "number": "555-0123",
+      "id": "12"
+    },
+    {
+      "name": "Hank Green",
+      "number": "555-4567",
+      "id": "13"
+    },
+    {
+      "name": "Ivy Turner",
+      "number": "555-8901",
+      "id": "14"
+    },
+    {
+      "name": "Jack White",
+      "number": "555-3456",
+      "id": "15"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
